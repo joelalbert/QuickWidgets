@@ -73,8 +73,8 @@ class MainActivity : Activity() {
 
         root.addView(label("Adding the tiles", 20f))
         root.addView(label(
-            "Swipe down twice, tap the edit (pencil) icon, and drag \"Private DNS\" and " +
-                "\"Proton VPN\" into your active tiles. Long-press a tile to open this screen.", 14f
+            "Swipe down twice, tap the edit (pencil) icon, and drag the \"Private DNS\" tile " +
+                "into your active tiles. Long-press a tile to open this screen.", 14f
         ))
 
         setContentView(ScrollView(this).apply {
